@@ -4,7 +4,7 @@ object Versions {
   val pekko      = "1.7.1"
   val pekkoHttp  = "1.5.0"
   val json4s     = "4.1.1"
-  val h2         = "2.5.252"
+  val h2         = "2.6.260"
   val logback    = "1.6.10"
   val slick      = "3.6.1"
   val tapir      = "1.14.5"
